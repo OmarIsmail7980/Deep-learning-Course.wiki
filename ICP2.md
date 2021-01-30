@@ -21,7 +21,17 @@ Second question asks the user to enter an integer then the code will tell how ma
 Third question read file to find word count then stores the input in the file
    first I read the the file
    ran a for loop to check the accuracies of each word
-   ran another for loop to print the output on another file![](https://drive.google.com/drive/u/0/folders/17eMjtMMWcBExo9z0gGZ7jlXufxkT3c2c)
+   ran another for loop to print the output on another file!
+
+
+Video link: https://youtu.be/-LGDwg1a75o
+
+
+I leaned how to open files and I got better at using while for loops lists and dictionaries
+
+I had trouble placing my output in a file for question 3 but my team mate showed me how to do it
+
+I'm not quite sure how to include screenshots in here but they will be in the ICP2 file
 
 
 

@@ -33,3 +33,6 @@ The result
 ![](https://github.com/OmarIsmail7980/Deep-learning-Course/blob/main/ICP3/Screen%20shots/Q3result.png)
 
 
+I faced some hiccups along this ICP since I never done any web scrapping and writing things to a file is still new to me. Also the exercises we did over Numpy where pretty new to me and I really fill confident about the concept I learned in class today. Overall this ICP was good practice and it helped me solidify all the concepts we had so far. 
+
+

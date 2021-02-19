@@ -31,4 +31,4 @@ Code for NB and linear SVM:
 ![](https://github.com/OmarIsmail7980/Deep-learning-Course/blob/main/ICP4/Screenshots/3code.png)
 
 
-
+Link to video: https://youtu.be/-gz2B4JfuYQ

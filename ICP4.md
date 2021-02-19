@@ -8,7 +8,7 @@ the next step I did is to check the correlation coefficient. The correlation coe
 ![correlation between sex and survivor](https://github.com/OmarIsmail7980/Deep-learning-Course/blob/main/ICP4/Screenshots/1result.png)
 
 The code I used to accomplish the task:
-![](https://github.com/OmarIsmail7980/Deep-learning-Course/blob/main/ICP4/svm.py)
+![code](https://github.com/OmarIsmail7980/Deep-learning-Course/blob/main/ICP4/svm.py)
 
 The next problem is to use Naive Bayes and Linear SVM Methods to predict the type of glass using glass dataset link:https://www.kaggle.com/uciml/glass
 

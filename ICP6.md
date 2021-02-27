@@ -25,5 +25,7 @@ Code:
 silhouette score for all three models:
 
 ![](https://github.com/OmarIsmail7980/Deep-learning-Course/blob/main/ICP6/screenshots/RESULT.png)
+
+link for the video: https://youtu.be/qCim8Z2DJ2k
  
 

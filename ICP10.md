@@ -30,5 +30,8 @@ output:
 ![](https://github.com/OmarIsmail7980/Deep-learning-Course/blob/main/ICP10/Screenshots/3%20result.jpg)
 
 
+Video link: https://youtu.be/F-TT4kAaP7o
+
+
 
 

@@ -1,4 +1,4 @@
-In this ICP we will be creating our first CNN model
+In this ICP we will be creating our first CNN model using Cifar10 dataset
 
 at first we will run the default source code
 

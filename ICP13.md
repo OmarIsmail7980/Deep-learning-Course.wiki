@@ -1,5 +1,7 @@
 in this ICP we are implementing autoencoder
 
+youtube link: https://youtu.be/9Uo7xOoaLIU
+
 for the first question I added one more layer to the encoder and decoder and I also added encoder and decoder model. The encoder and decoder model will be used to encode and decode images. After that autoencoder model will be created which will be taken the input size which 784 and decoded layer. The decoded layer will also be using the encoded layer. 
 
 Code:
